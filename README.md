@@ -24,5 +24,3 @@ Following the assignment instructions, the project performs:
    - Classification report  
    - ROC curve  
 
-## Structure
-
