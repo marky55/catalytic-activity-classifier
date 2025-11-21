@@ -1,0 +1,22 @@
+# Ignore virtual environments
+venv/
+.env/
+.venv/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore temp files
+*.dll
+*.zip
+*.xlsx
+*.csv
+
+# Allow only src and bio_data
+!src/
+!bio_data/
